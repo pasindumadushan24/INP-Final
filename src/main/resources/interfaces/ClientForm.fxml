@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: gray;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.controller.ClientController">
+
+    <children>
+        <VBox layoutX="14.0" layoutY="14.0" prefHeight="572.0" prefWidth="372.0" spacing="10.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="372.0" spacing="10.0">
+                    <children>
+                        <VBox prefWidth="300.0" spacing="5.0">
+                            <children>
+                                <Label text="Group Chat Client">
+                                    <font>
+                                        <Font name="System Bold" size="28.0" />
+                                    </font>
+                                </Label>
+                                <TextField fx:id="usernameField" prefWidth="150.0" promptText="Enter your username" />
+                                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                    <children>
+                                        <Button fx:id="connectBtn" onAction="#connectToServer" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: blue; -fx-text-fill: white; -fx-font-weight: bold;" text="Connect" />
+                                        <Button fx:id="disconnectBtn" onAction="#disconnectFromServer" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold;" text="Disconnect" />
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+                <ScrollPane fx:id="scrollPane" prefHeight="450.0" prefWidth="372.0" vbarPolicy="ALWAYS">
+                    <content>
+                        <VBox fx:id="chatDisplay" spacing="10.0" />
+                    </content>
+                </ScrollPane>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="372.0" spacing="10.0">
+                    <children>
+                        <TextField fx:id="msgInput" prefHeight="35.0" prefWidth="280.0" promptText="Type your message here..." />
+                        <Button fx:id="sendBtn" onAction="#sendMsg" prefHeight="35.0" prefWidth="35.0" style="-fx-background-color: transparent; -fx-border-color: transparent;">
+                            <graphic>
+                                <ImageView fitHeight="35.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../assets/img.png" />
+                                    </image>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
